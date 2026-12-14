@@ -1,68 +1,44 @@
 <h1 align="center">Fala aí 👋, eu sou o Jonas</h1>
 
 <p align="center">
-  <img src="https://github.com/jonaslep/jonaslep/blob/main/ft%20perf%20linkk%20(1).png" width="200px" style="border-radius:50%" />
-</p>
-
-<p align="center">
-  💻 Estudante de Análise e Desenvolvimento de Sistemas <br>
-  🚀 Focado em desenvolvimento web <br>
-  📍 Brasil
+  💻 Estudante de Análise e Desenvolvimento de Sistemas<br>
+  🚀 Desenvolvimento web front-end e full stack<br>
+  📍 Olinda/PE, Brasil · Inglês B2<br>
+  🎯 Buscando estágio front-end/full stack, inclusive remoto
 </p>
 
 ---
 
 ## 🧠 Sobre mim
 
-Sou um desenvolvedor em formação, atualmente estudando e criando projetos práticos para evoluir minhas habilidades.
-
-Tenho foco em desenvolvimento web e estou aprendendo tanto o front-end quanto o back-end, buscando me tornar um desenvolvedor full stack.
+Sou desenvolvedor web em evolução prática, criando projetos com HTML5, CSS3, JavaScript e consumo de APIs REST. Também estudo React, Node.js e TypeScript para atuar como desenvolvedor full stack.
 
 ---
 
-## 🚀 Tecnologias que uso
+## 🚀 Tecnologias
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JS" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+HTML5 · CSS3 · JavaScript · React · Node.js · Express · SQLite · Git · GitHub · APIs REST
 
----
+## 📚 Estudando agora
 
-## 📚 Atualmente estudando
-
-- Node.js  
-- APIs REST  
-- Banco de dados  
-- Boas práticas de código  
+- React e TypeScript
+- Node.js e APIs REST
+- Banco de dados
+- Boas práticas de código
 
 ---
 
 ## 📌 Projetos em destaque
 
-🔹 [Tela de Login](https://github.com/jonaslep/javascript-iniciante/tree/main/tela-de-login)  
-🔹 [Timer Pomodoro](https://github.com/jonaslep/javascript-iniciante/tree/main/timer-pomodoro)  
-🔹 [TODO-List](https://github.com/jonaslep/To-Do-List)  
-🔹 [Calculadora](https://github.com/jonaslep/javascript-iniciante/tree/main/calculadora)  
-🔹 [Slide-puzzle](https://github.com/jonaslep/javascript-iniciante/tree/main/slide-puzzle)
-
----
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jonaslep&show_icons=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonaslep&layout=compact&theme=tokyonight"/>
-</p>
+- [To-Do API](https://github.com/jonaslep/To-Do-List) — aplicação full stack com Node.js, Express, SQLite e CRUD via API REST
+- [Timer Pomodoro](https://github.com/jonaslep/javascript-iniciante/tree/main/timer-pomodoro) — ciclos de foco com JavaScript
+- [Tela de Login](https://github.com/jonaslep/javascript-iniciante/tree/main/tela-de-login) — interface responsiva com HTML, CSS e JavaScript
+- [Calculadora](https://github.com/jonaslep/javascript-iniciante/tree/main/calculadora) — lógica e manipulação do DOM
+- [Slide Puzzle](https://github.com/jonaslep/javascript-iniciante/tree/main/slide-puzzle) — jogo 15 Puzzle em JavaScript
 
 ---
 
 ## 📫 Contato
 
-- LinkedIn: https://www.linkedin.com/in/jonathan-rodrigues-934225405/
+- LinkedIn: https://www.linkedin.com/in/jonaslep-rodrigues/
 - Email: jsouza.jsrodrigues@gmail.com
-
----
-
-⭐ Sempre buscando evoluir e aprender mais todos os dias.
