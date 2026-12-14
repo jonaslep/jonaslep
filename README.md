@@ -11,18 +11,18 @@
 
 ## 🧠 Sobre mim
 
-Sou desenvolvedor web em evolução prática, criando projetos com HTML5, CSS3, JavaScript e consumo de APIs REST. Também estudo React, Node.js e TypeScript para atuar como desenvolvedor full stack.
+Sou desenvolvedor web em evolução prática, criando projetos com HTML5, CSS3, JavaScript e consumo de APIs REST. Também estudo Node.js para atuar como desenvolvedor full stack; React e TypeScript são meus próximos estudos.
 
 ---
 
 ## 🚀 Tecnologias
 
-HTML5 · CSS3 · JavaScript · React · Node.js · Express · SQLite · Git · GitHub · APIs REST
+HTML5 · CSS3 · JavaScript · Node.js · Express · SQLite · Git · GitHub · APIs REST
 
 ## 📚 Estudando agora
 
-- React e TypeScript
 - Node.js e APIs REST
+- React e TypeScript (próximos estudos)
 - Banco de dados
 - Boas práticas de código
 
